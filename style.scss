@@ -1,0 +1,17 @@
+@use 'variables' as v;
+@use 'navbar';
+@use 'mainbg';
+.wrapper {
+    display: flex;
+}
+body {
+
+    background-color: gray;
+}
+hr {
+    height: 2px;
+    background-color: gray;
+    border: none;
+    opacity: 0.1;
+    
+}

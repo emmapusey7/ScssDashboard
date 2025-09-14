@@ -1,0 +1,109 @@
+@use 'variables' as v;
+a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 16px;
+    
+    
+    &:hover {
+        color: v.$primary-color;
+        }
+}
+.logo {
+    height: 17px;
+
+}
+.navlogo {
+    height:35px;
+    position: absolute;
+    left: 4%;
+    bottom: 44%;
+}
+.navlogo2 {
+    height: 30px;
+    position: absolute;
+    left: 5%;
+    bottom: 37%;
+}
+.navlogo3 {
+    height: 30px;
+    position: absolute;
+    left: 6%;
+    bottom: 29%;
+}
+.navbar {
+    position: relative;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: v.$secondary-color;
+    width:300px;
+    padding: 20px;
+    height: 830px;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+    
+} 
+li{list-style: none;
+
+    img{
+        height: 25px;
+        display: float;
+    }
+    .logoone {
+        position: absolute;
+        left: 14%;
+        bottom: 49%;
+    }
+    .logotwo {
+       position: absolute;
+        left: 14%;
+        bottom: 42%;
+    }
+    .logothree {
+        position: absolute;
+        left: 14%;
+        bottom: 35%;
+    }
+    .logofour {
+        position: absolute;
+        left: 14%;
+        bottom: 28%;
+    }
+}
+
+@media (max-width: 1300px) {
+    .navbar {
+        display: none;
+    }
+.menu-button {
+    .menu-btn {
+        display:block;
+    }
+}
+}
+
+.profileimg {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+}
+.lightordark {
+    display: flex;
+    justify-content: center;
+    padding: 80px;
+    bottom: 5%;
+    left: 30%;
+    font-size: 20px;
+    z-index: 2;
+    padding: 1%;
+    padding-right: 20px;
+    position: absolute;
+    border-radius: 10px;
+    
+}
